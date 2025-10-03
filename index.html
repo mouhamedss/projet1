@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hackerdance</title>
+    <style>
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(270deg,#0f2027, #203a43, #2c5364);
+    background-size: 600% 600%;
+    animation: gradientMove 15s ease infinite;
+    color: whitesmoke;
+    font-family: arial, sans-serif;
+    text-align: center;
+}
+ @keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50%{background-position: 100% 50%;}
+    100%{background-position: 0% 50%;}
+ }
+ .dragon {
+    width: 400px;
+    transition: transform 0.3s;
+    cursor: pointer;
+ }
+ .dragon:hover {
+    transform: scale(1.1);
+ }
+ .bnt {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #ff0000;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 20px;
+ }
+    </style>
+</head>
+<body>
+    <h1>welcome to the dance hacker page</h1>
+    <p>enjoy the atmosphere and chose the button to go to YouTube</p>
+    <img class="dragon" src="https://media.giphy.com/media/YQitE4YNQNahy/giphy.gif" alt="hacker mime">
+</a>
+<a href="https://www.youtube.com/" target="_blank" class="btn">GO TO YouTube</a>
+<audio autoplay loop>
+    <source src="https://www.soundhelix.com/examples/mp3/soundhelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+</body>
+</html>
